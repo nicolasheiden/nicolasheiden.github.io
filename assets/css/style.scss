@@ -160,13 +160,9 @@ html body #main_content .project-tabs a:focus-visible {
   outline: none;
 }
 
-html body #main_content #about,
-html body #main_content #projects,
 html body #main_content #media,
-html body #main_content #contact,
-html body #main_content #shifting-order,
-html body #main_content #bullet-row,
-html body #main_content #poggle-ascension {
+html body #main_content h2[id],
+html body #main_content h3[id] {
   scroll-margin-top: 96px;
 }
 
@@ -411,8 +407,8 @@ html body .shell footer > p a {
 
 @media screen and (max-width: 640px) {
   html body {
-    font-size: 28px;
-    line-height: 1.5;
+    font-size: 16px;
+    line-height: 1.6;
   }
 
   html body .shell header {
@@ -421,8 +417,8 @@ html body .shell footer > p a {
   }
 
   html body .shell header h1 {
-    padding: 20px 22px 6px;
-    font-size: 2em;
+    padding: 18px 20px 6px;
+    font-size: 1.75em;
   }
 
   html body .shell header h2 {
@@ -430,12 +426,12 @@ html body .shell footer > p a {
   }
 
   html body #main_content {
-    padding: 32px 24px 40px;
+    padding: 32px 20px 40px;
   }
 
   html body #main_content .page-tabs {
-    margin: -32px -24px 0;
-    padding: 0 24px;
+    margin: -32px -20px 0;
+    padding: 0 6px;
   }
 
   html body #main_content .page-tabs a {
@@ -444,8 +440,8 @@ html body .shell footer > p a {
 
   html body #main_content .project-tabs {
     top: 46px;
-    margin: 0 -24px 24px;
-    padding: 0 24px;
+    margin: 0 -20px 24px;
+    padding: 0 6px;
   }
 
   html body #main_content .project-tabs a {

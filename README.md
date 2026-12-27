@@ -17,7 +17,7 @@
 
 
 <h2 id="intro"><u>Who am I?</u></h2>
-My name is Nicolas Heiden. I'm a Swedish, American Game Programmer/Designer studying at YRGO Game Programmer in Gothenburg, Sweden. I love all things nerdy and love to compete in everything from games to sports. I used to be a Semi-Professional Basketball player but now I have picked up playing Flesh and Blood TCG (Trading Card Game) professionally to scratch that competetive itch. I've always had a love for gaming from playing the orginal LEGO Star Wars games to getting destroyed in Elden Ring. I have played almost every genre of video game as I love to try new things and learn about what we can accomplish as game creators. Making games has been a dream of mine for a long time and I hope to continue making fun and interesting games.
+My name is Nicolas Heiden. I'm a Swedish-American Game Programmer/Designer studying at YRGO Game Programmer in Gothenburg, Sweden. I love all things nerdy and love to compete in everything from games to sports. I used to be a Semi-Professional Basketball player but now I have picked up playing Flesh and Blood TCG (Trading Card Game) professionally to scratch that competitive itch. I've always had a love for gaming from playing the original LEGO Star Wars games to getting destroyed in Elden Ring. I have played almost every genre of video game as I love to try new things and learn about what we can accomplish as game creators. Making games has been a dream of mine for a long time and I hope to continue making fun and interesting games.
 
 <h2 id="contact">Contact</h2>
 
@@ -124,7 +124,7 @@ Through Bullet Row, I gained hands-on experience in gameplay systems, Blueprint-
 		<video class="gameplay-video" src="/Videos/PA_Gameplay.mp4" poster="/Videos/PA_Gameplay.jpg" width="410" height="900" muted loop playsinline preload="none" aria-label="Poggle Ascension gameplay"></video>
 	</figure>
 </div>
-Poggle Ascension is a small, solo-developed mobile game created in Unity. Inspired by hearing about Peglin but never having played it, I set out to recreate the core concept based solely on what I knew about the game. I also designed and made all the art in the game using Asesprite.
+Poggle Ascension is a small, solo-developed mobile game created in Unity. Inspired by hearing about Peglin but never having played it, I set out to recreate the core concept based solely on what I knew about the game. I also designed and made all the art in the game using Aseprite.
 
 The result is a short roguelike inspired by pachinko, where players launch Orbs onto a peg-filled board to earn enough points to progress to the next level. Between levels, players can purchase new Orbs and rearrange their firing order, adding a layer of strategy and progression to each run.
 
@@ -150,7 +150,7 @@ The project was an opportunity to explore a new gameplay concept independently w
 		</a>
 	</figure>
 </div>
-Guard of the Crossing is a 3 week long Unity project where we ventured into the realm of Virual Reality. It is a game where objects come flying at you and you need to slice through some with your sword, block some with your shield, and dodge certain other objects. My role was mainly working on some particle effects and working with the main slicing logic. The slicing works quite well and checks where you entered with the sword and where you left to leave a correctly oriented slice. 
+Guard of the Crossing is a three-week-long Unity project where we ventured into the realm of Virtual Reality. It is a game where objects come flying at you and you need to slice through some with your sword, block some with your shield, and dodge certain other objects. My role was mainly working on some particle effects and working with the main slicing logic. The slicing works quite well and checks where you entered with the sword and where you left to leave a correctly oriented slice. 
 
 
 ---
@@ -178,7 +178,7 @@ Guard of the Crossing is a 3 week long Unity project where we ventured into the 
 		</a>
 	</figure>
 </div>
-MAS-Q is a Papers Please like where you're an booth ticket inspector for a concert venue. Accept everyone on the Guest List and keep those not on there out. If you let someone in that you're not supposed to, beware as their masks may be more real than you expect. This game was made in Unity for Global Game Jam 2026 where the theme was Masks. I handled the picking up of the tickets and how you accpeted and declined concert goers.
+MAS-Q is a Papers, Please-like where you're a booth ticket inspector for a concert venue. Accept everyone on the Guest List and keep those not on there out. If you let someone in that you're not supposed to, beware as their masks may be more real than you expect. This game was made in Unity for Global Game Jam 2026 where the theme was Masks. I handled the picking up of the tickets and how you accepted and declined concert goers.
 
 ---
 
@@ -191,4 +191,4 @@ MAS-Q is a Papers Please like where you're an booth ticket inspector for a conce
 		<img src="/Gifs/BartenderMog.gif" alt="Bartender Mog in Drill Baby Drill">
 	</figure>
 </div>
-Drill Baby Drill is a Sokuban game made in our own hand built engine. Myself and a partner made the engine with SDL3 and programmed the game in C++. I also hand drew the playable character in Asesprite.
+Drill Baby Drill is a Sokoban game made in our own hand-built engine. Myself and a partner made the engine with SDL3 and programmed the game in C++. I also hand drew the playable character in Aseprite.

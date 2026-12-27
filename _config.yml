@@ -2,4 +2,17 @@ remote_theme: pages-themes/merlot@v0.2.0
 plugins:
 - jekyll-remote-theme
 title: Nicolas Heiden - Game Developer/Designer
-description:
+tagline: Unity, Unreal Engine and C++
+description: "Game programmer and designer in Gothenburg, Sweden. See my work in Unity, Unreal Engine and C++, including Shifting Order and Bullet Row."
+url: https://www.nicolasheiden.com
+
+# Image shown when the site is shared on LinkedIn, Discord, etc.
+defaults:
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /Images/link-preview.jpg
+        width: 1200
+        height: 630
+        alt: Nicolas Heiden, game developer and designer, with gameplay from Shifting Order and Bullet Row
