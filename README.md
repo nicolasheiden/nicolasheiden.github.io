@@ -46,7 +46,7 @@ Here are some of the Projects I've been involved with:
 <h3 id="shifting-order"><a class="project-title-link" href="https://yrgo.itch.io/shifting-order" target="_blank" rel="noopener noreferrer">Shifting Order</a></h3>
 <figure class="project-showcase">
 	<a class="project-media-link" href="https://yrgo.itch.io/shifting-order" target="_blank" rel="noopener noreferrer" aria-label="Open Shifting Order on itch.io">
-		<img src="/Gifs/SO_GameplayGif.gif" alt="Shifting Order gameplay featuring the red panda protagonist">
+		<video class="gameplay-video" src="/Videos/SO_GameplayGif.mp4" poster="/Videos/SO_GameplayGif.jpg" width="800" height="450" muted loop playsinline preload="none" aria-label="Shifting Order gameplay featuring the red panda protagonist"></video>
 	</a>
 </figure>
 ### My Roles
@@ -66,12 +66,12 @@ Through Shifting Order, I gained experience in designing core gameplay interacti
 <div class="project-gallery">
 	<figure>
 		<a class="project-media-link" href="https://yrgo.itch.io/shifting-order" target="_blank" rel="noopener noreferrer" aria-label="Open Shifting Order on itch.io">
-			<img src="/Gifs/SO_TerminalGP.gif" alt="Shifting Order terminal puzzle interface">
+			<video class="gameplay-video" src="/Videos/SO_TerminalGP.mp4" poster="/Videos/SO_TerminalGP.jpg" width="800" height="449" muted loop playsinline preload="none" aria-label="Shifting Order terminal puzzle interface"></video>
 		</a>
 	</figure>
 	<figure>
 		<a class="project-media-link" href="https://yrgo.itch.io/shifting-order" target="_blank" rel="noopener noreferrer" aria-label="Open Shifting Order on itch.io">
-			<img src="/Gifs/SO_LevelSelectGP.gif" alt="Shifting Order level select screen">
+			<video class="gameplay-video" src="/Videos/SO_LevelSelectGP.mp4" poster="/Videos/SO_LevelSelectGP.jpg" width="800" height="449" muted loop playsinline preload="none" aria-label="Shifting Order level select screen"></video>
 		</a>
 	</figure>
 </div>
@@ -81,7 +81,7 @@ Through Shifting Order, I gained experience in designing core gameplay interacti
 <h3 id="bullet-row"><a class="project-title-link" href="https://yrgo.itch.io/bullet-row" target="_blank" rel="noopener noreferrer">Bullet Row</a></h3>
 <figure class="project-showcase">
 	<a class="project-media-link" href="https://yrgo.itch.io/bullet-row" target="_blank" rel="noopener noreferrer" aria-label="Open Bullet Row on itch.io">
-		<img src="/Gifs/BR_Gameplay.gif" alt="Bullet Row Gameplay">
+		<video class="gameplay-video" src="/Videos/BR_Gameplay.mp4" poster="/Videos/BR_Gameplay.jpg" width="800" height="499" muted loop playsinline preload="none" aria-label="Bullet Row Gameplay"></video>
 	</a>
 </figure>
 ### My Roles
@@ -103,12 +103,12 @@ Through Bullet Row, I gained hands-on experience in gameplay systems, Blueprint-
 <div class="project-gallery">
 <figure>
 	<a class="project-media-link" href="https://yrgo.itch.io/bullet-row" target="_blank" rel="noopener noreferrer" aria-label="Open Bullet Row on itch.io">
-		<img src="/Gifs/BR_Gamba.gif" alt="Bullet Row Slot Machine">
+		<video class="gameplay-video" src="/Videos/BR_Gamba.mp4" poster="/Videos/BR_Gamba.jpg" width="800" height="499" muted loop playsinline preload="none" aria-label="Bullet Row Slot Machine"></video>
 	</a>
 </figure>
 <figure>
 	<a class="project-media-link" href="https://yrgo.itch.io/bullet-row" target="_blank" rel="noopener noreferrer" aria-label="Open Bullet Row on itch.io">
-		<img src="/Gifs/BR_Shop.gif" alt="Bullet Row Shop">
+		<video class="gameplay-video" src="/Videos/BR_Shop.mp4" poster="/Videos/BR_Shop.jpg" width="800" height="499" muted loop playsinline preload="none" aria-label="Bullet Row Shop"></video>
 	</a>
 </figure>
 </div>
@@ -121,7 +121,7 @@ Through Bullet Row, I gained hands-on experience in gameplay systems, Blueprint-
 		<img src="/Images/bingustitle.png" alt="Bingus title screen from Poggle Ascension">
 	</figure>
 	<figure>
-		<img src="/Gifs/PA_Gameplay.gif" alt="Poggle Ascension gameplay">
+		<video class="gameplay-video" src="/Videos/PA_Gameplay.mp4" poster="/Videos/PA_Gameplay.jpg" width="410" height="900" muted loop playsinline preload="none" aria-label="Poggle Ascension gameplay"></video>
 	</figure>
 </div>
 Poggle Ascension is a small, solo-developed mobile game created in Unity. Inspired by hearing about Peglin but never having played it, I set out to recreate the core concept based solely on what I knew about the game. I also designed and made all the art in the game using Asesprite.
@@ -135,7 +135,7 @@ The project was an opportunity to explore a new gameplay concept independently w
 <h3 id="guard-of-the-crossing"><a class="project-title-link" href="https://dumlo.itch.io/guard-of-the-crossing" target="_blank" rel="noopener noreferrer">Guard of the Crossing</a></h3>
 <figure class="project-showcase crossing-showcase">
 	<a class="project-media-link" href="https://dumlo.itch.io/guard-of-the-crossing" target="_blank" rel="noopener noreferrer" aria-label="Open Guard of the Crossing on itch.io">
-		<img src="/Gifs/guardofthecrossing.gif" alt="Guard of the Crossing gameplay">
+		<video class="gameplay-video" src="/Videos/guardofthecrossing.mp4" poster="/Videos/guardofthecrossing.jpg" width="800" height="450" muted loop playsinline preload="none" aria-label="Guard of the Crossing gameplay"></video>
 	</a>
 </figure>
 <div class="project-gallery crossing-gallery">
@@ -158,7 +158,7 @@ Guard of the Crossing is a 3 week long Unity project where we ventured into the 
 <h3 id="mas-q"><a class="project-title-link" href="https://superguardian.itch.io/mas-q" target="_blank" rel="noopener noreferrer">MAS-Q</a></h3>
 <figure class="project-showcase">
 	<a class="project-media-link" href="https://superguardian.itch.io/mas-q" target="_blank" rel="noopener noreferrer" aria-label="Open MAS-Q on itch.io">
-		<img src="/Gifs/MasqGP.gif" alt="MAS-Q gameplay animation">
+		<video class="gameplay-video" src="/Videos/MasqGP.mp4" poster="/Videos/MasqGP.jpg" width="1914" height="1198" muted loop playsinline preload="none" aria-label="MAS-Q gameplay animation"></video>
 	</a>
 </figure>
 <div class="project-gallery masq-gallery">
@@ -185,7 +185,7 @@ MAS-Q is a Papers Please like where you're an booth ticket inspector for a conce
 <h3 id="drill-baby-drill">Drill Baby Drill</h3>
 <div class="project-gallery drill-gallery">
 	<figure>
-		<img src="/Gifs/DBDGP.gif" alt="Drill Baby Drill gameplay">
+		<video class="gameplay-video" src="/Videos/DBDGP.mp4" poster="/Videos/DBDGP.jpg" width="952" height="786" muted loop playsinline preload="none" aria-label="Drill Baby Drill gameplay"></video>
 	</figure>
 	<figure>
 		<img src="/Gifs/BartenderMog.gif" alt="Bartender Mog in Drill Baby Drill">

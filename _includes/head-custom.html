@@ -7,3 +7,33 @@
 
   gtag('config', 'G-ZZ1VF23BW9');
 </script>
+
+<!-- Body font (Figtree, SIL Open Font License) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,800;1,400&display=swap">
+
+<!-- Load and play gameplay videos only while they are on screen -->
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var videos = document.querySelectorAll('video.gameplay-video');
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (reduceMotion || !('IntersectionObserver' in window)) {
+      videos.forEach(function (video) { video.controls = true; });
+      return;
+    }
+
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.play().catch(function () { entry.target.controls = true; });
+        } else {
+          entry.target.pause();
+        }
+      });
+    }, { rootMargin: '200px 0px' });
+
+    videos.forEach(function (video) { observer.observe(video); });
+  });
+</script>

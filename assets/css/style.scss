@@ -3,30 +3,6 @@
 
 @import "{{ site.theme }}";
 
-@font-face {
-  font-family: 'Coolvetica';
-  src: url('../../Fonts/coolvetica/Coolvetica%20Rg.otf') format('opentype');
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Coolvetica';
-  src: url('../../Fonts/coolvetica/Coolvetica%20Rg%20It.otf') format('opentype');
-  font-style: italic;
-  font-weight: 400;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Coolvetica';
-  src: url('../../Fonts/coolvetica/Coolvetica%20Hv%20Comp.otf') format('opentype');
-  font-style: normal;
-  font-weight: 800;
-  font-display: swap;
-}
-
 :root {
   color-scheme: light;
   --ink: #111111;
@@ -50,7 +26,7 @@ html {
 html body {
   background: #000000;
   color: var(--ink);
-  font: normal normal 17px/1.7 'Coolvetica', sans-serif;
+  font: normal normal 17px/1.7 'Figtree', sans-serif;
 }
 
 html body .shell {
@@ -86,7 +62,7 @@ html body .shell header h2 {
   padding: 0 28px 24px;
   background: transparent;
   color: #c8c8c8;
-  font: normal normal 1em/1.5 'Coolvetica', sans-serif;
+  font: normal normal 1em/1.5 'Figtree', sans-serif;
   text-align: left;
 }
 
@@ -231,7 +207,9 @@ html body #main_content .project-showcase {
 }
 
 html body #main_content .project-showcase img,
-html body #main_content .project-gallery img {
+html body #main_content .project-showcase video,
+html body #main_content .project-gallery img,
+html body #main_content .project-gallery video {
   display: block;
   box-sizing: border-box;
   width: 100%;
@@ -415,7 +393,7 @@ html body .shell footer span.ribbon-inner p {
   padding: 0;
   background: transparent;
   color: #c8c8c8;
-  font: normal normal 0.9em/1.5 'Coolvetica', sans-serif;
+  font: normal normal 0.9em/1.5 'Figtree', sans-serif;
 }
 
 html body .shell footer span.ribbon-inner a,
